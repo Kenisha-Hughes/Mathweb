@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Math Functions with User Input</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 50px;
+        }
+        .input-container {
+            margin: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        button {
+            margin: 5px;
+            padding: 8px 15px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <h1>JavaScript Math Functions with User Input</h1>
+    
+    <div class="input-container">
+        <label>Enter a number to find the square root:</label>
+        <input type="number" id="sqrtInput" placeholder="e.g., 25">
+        <button onclick="displaySquareRoot()">Calculate Square Root</button>
+    </div>
+
+    <div class="input-container">
+        <label>Generate a random number between:</label>
+        <input type="number" id="minInput" placeholder="Min value (e.g., 1)">
+        <input type="number" id="maxInput" placeholder="Max value (e.g., 10)">
+        <button onclick="displayRandomNumber()">Generate Random Number</button>
+    </div>
+
+    <div class="input-container">
+        <label>Enter a decimal number to round:</label>
+        <input type="number" id="roundInput" placeholder="e.g., 4.6">
+        <button onclick="displayRoundedNumber()">Round Number</button>
+    </div>
+
+    <div class="input-container">
+        <label>Enter base and exponent for power calculation:</label>
+        <input type="number" id="baseInput" placeholder="Base (e.g., 2)">
+        <input type="number" id="exponentInput" placeholder="Exponent (e.g., 3)">
+        <button onclick="displayPower()">Calculate Power</button>
+    </div>
+
+    <div class="input-container">
+        <label>Enter a number to find its absolute value:</label>
+        <input type="number" id="absInput" placeholder="e.g., -10">
+        <button onclick="displayAbsoluteValue()">Calculate Absolute Value</button>
+    </div>
+    
+    <div id="result" style="margin-top: 20px; font-size: 18px; font-weight: bold;"></div>
+
+    <!-- Link to the JavaScript file -->
+    <script src="mathFunctions1.js"></script>
+</body>
+</html>
